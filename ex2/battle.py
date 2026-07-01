@@ -34,7 +34,7 @@ class AggressiveStrategy(BattleStrategy):
             print(creature.attack())
             print(creature.revert())
 
-    def is_valid(self, creature: Creature):
+    def is_valid(self, creature: Creature) -> bool:
         return isinstance(creature, TransformCapability)
 
 

@@ -33,10 +33,10 @@ class Bloomelle(Creature, HealCapability):
     def __init__(self) -> None:
         super().__init__("Bloomelle", "Grass/Fairy")
 
-    def attack(self):
+    def attack(self) -> str:
         return f"{self._name} uses  Petal Dance!"
 
-    def heal(self):
+    def heal(self) -> str:
         return f"{self._name} heals itself and others for a large amount"
 
 
@@ -55,7 +55,7 @@ class Shiftling(Creature, TransformCapability):
         self._transform = True
         return f"{self._name} shifts into a sharper form!"
 
-    def revert(self):
+    def revert(self) -> str:
         return f"{self._name} returns to normal."
 
 
