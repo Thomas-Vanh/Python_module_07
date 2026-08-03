@@ -29,7 +29,7 @@ def battle(lst_opps: list[tuple[CreatureFactory, BattleStrategy]]) -> None:
                 strat1.act(c1)
                 strat2.act(c2)
             except ValueError as e:
-                print(e)
+                print(f"Battle error, aborting tournament: {e}")
 
 
 if __name__ == "__main__":

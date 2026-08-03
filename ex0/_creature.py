@@ -35,7 +35,7 @@ class Pyrodon(Creature):
 class Aquabub(Creature):
     def __init__(self) -> None:
         super().__init__("Aquabub", "Water")
-        self._tech: str = " Water Gun"
+        self._tech: str = "Water Gun"
 
     def attack(self) -> str:
         return f"{self._name} uses {self._tech}!"
@@ -44,7 +44,7 @@ class Aquabub(Creature):
 class Torragon(Creature):
     def __init__(self) -> None:
         super().__init__("Torragon", "Water")
-        self._tech: str = " Hydro Pump"
+        self._tech: str = "Hydro Pump"
 
     def attack(self) -> str:
         return f"{self._name} uses {self._tech}!"

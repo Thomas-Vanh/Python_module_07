@@ -42,7 +42,7 @@ class DefensiveStrategy(BattleStrategy):
     def act(self, creature: Creature) -> None:
         if not self.is_valid(creature):
             raise ValueError(f"Invalid Creature '{creature._name}' "
-                             "for this aggressive strategy")
+                             "for this defensive strategy")
         if isinstance(creature, HealCapability):
             print(creature.attack())
             print(creature.heal())
